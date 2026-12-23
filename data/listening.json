@@ -1,0 +1,227 @@
+{
+ "parts": [
+  {
+   "n": 1,
+   "title": "",
+   "audio": "audio/part1.mp3",
+   "groups": [
+    {
+     "type": "html",
+     "from": 1,
+     "to": 10,
+     "head": "Questions 1–10",
+     "instr": [
+      "Complete the notes below.",
+      "Write <strong>NO MORE THAN ONE WORD AND/OR A NUMBER</strong> in each gap"
+     ],
+     "html": "<p class=\"n-title\"><strong>Goodbye party for John</strong></p><div class=\"tablewrap\"><table class=\"qtable\"><tr><td>Venue:</td><td>College Dining room</td></tr><tr><td>Invitations (Tony)<br>Who to invite:</td><td>- John and his [[1]]<br>- Director<br>- the office [[2]]<br>- all the teachers<br>- all the [[3]]</td></tr><tr><td>Date for sending invitations:</td><td>[[4]]</td></tr><tr><td><strong>Present (Lisa)</strong></td><td></td></tr><tr><td>Collect money:</td><td>- coffee breaks<br>- $ [[5]]</td></tr><tr><td>Check prices for:</td><td>- CD players<br>- set of [[6]]<br>- coffee [[7]]</td></tr><tr><td>Ask guests to bring:</td><td>- snacks<br>- music [[8]]<br>- [[9]]</td></tr><tr><td>Ask students to prepare a</td><td>- [[10]]</td></tr></table></div>"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "",
+   "audio": "audio/part2.mp3",
+   "groups": [
+    {
+     "type": "html",
+     "from": 11,
+     "to": 20,
+     "head": "Questions 11–20",
+     "instr": [
+      "Complete the notes below.",
+      "Write <strong>NO MORE THAN TWO WORDS</strong> for each answer."
+     ],
+     "html": "<p class=\"n-title\"><strong>Tower Hill Pageant</strong></p><p class=\"n-h\"><strong>Londinium</strong></p><p>Romans built [[11]] linked by roads.</p><p>Londinium was a port.</p><p class=\"n-h\"><strong>Lundenwic</strong></p><p>It was the port of London in [[12]]</p><p>Aldwych is a street named after ‘old port’ in Old English.</p><p>People sold goods and [[13]]</p><p>English King Alfred moved the population to the Roman walls so as to defend against [[14]]</p><p class=\"n-h\"><strong>London prior to Norman Conquest</strong></p><p>King Edward built a church in ‘Westminster’.</p><p>He also built a palace for [[15]]</p><p>William Conqueror built [[16]] , including the Tower of London.</p><p>He also had the Domesday Book - it was a [[17]] about the land and livestock in British counties.</p><p class=\"n-h\"><strong>Mediaeval London</strong></p><p>Imports would go to the quays. Exports were taken to Customs House and [[18]] were collected. The fire was a constant threat in mediaeval London.</p><p class=\"n-h\"><strong>Tudor London</strong></p><ul><li>Fine houses were located to the west of London.</li><li>The Globe Theatre was direct across from the first stone bridge.</li><li>Commerce was within [[19]]</li></ul><p>The first stone bridge had 19 arches and a [[20]] which was raised when an attack would occur.</p>"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "",
+   "audio": "audio/part3.mp3",
+   "groups": [
+    {
+     "type": "mcq",
+     "from": 21,
+     "to": 24,
+     "head": "Questions 21–24",
+     "instr": [
+      "Choose the correct letter, <strong>A</strong>, <strong>B</strong> or <strong>C</strong>."
+     ],
+     "items": [
+      {
+       "n": 21,
+       "q": "What is the students’ purpose in mentioning the way dolphins make sounds?",
+       "options": {
+        "A": "To show comparison with human speech.",
+        "B": "To show the unusual anatomy of a dolphin’s head.",
+        "C": "To show recent developments in understanding the meaning of the sounds."
+       }
+      },
+      {
+       "n": 22,
+       "q": "According to Fran, Hector’s dolphins are unaffected by",
+       "options": {
+        "A": "tourist numbers.",
+        "B": "the threat from fishing nets.",
+        "C": "their slow breeding rate."
+       }
+      },
+      {
+       "n": 23,
+       "q": "The New Zealand Government set up a marine sanctuary",
+       "options": {
+        "A": "because of public pressure.",
+        "B": "as a result of scientific research.",
+        "C": "to protect a dolphin feeding ground."
+       }
+      },
+      {
+       "n": 24,
+       "q": "Where is the largest population of Hector’s dolphins in New Zealand?",
+       "options": {
+        "A": "The east coast.",
+        "B": "Southland.",
+        "C": "The west coast."
+       }
+      }
+     ],
+     "title": "Dolphin presentation"
+    },
+    {
+     "type": "box",
+     "from": 25,
+     "to": 30,
+     "head": "Questions 25–30",
+     "instr": [
+      "Which special characteristic does each of the following types of dolphin have?",
+      "Write the correct letter, <strong>A-H</strong>."
+     ],
+     "boxTitle": "Special characteristics",
+     "options": {
+      "A": "swim along behind boats",
+      "B": "swim in unusually large groups",
+      "C": "live along New Zealand’s entire coastline",
+      "D": "swim beneath slow-moving boats",
+      "E": "tend to be solitary",
+      "F": "live only off New Zealand’s northwest coast",
+      "G": "are the second largest dolphin species in New Zealand",
+      "H": "are seen mostly in Kaikoura"
+     },
+     "after": false,
+     "items": [
+      {
+       "n": 25,
+       "t": "Common dolphins"
+      },
+      {
+       "n": 26,
+       "t": "Dusky dolphins"
+      },
+      {
+       "n": 27,
+       "t": "Hector’s dolphins"
+      },
+      {
+       "n": 28,
+       "t": "Maui’s dolphins"
+      },
+      {
+       "n": 29,
+       "t": "Orcas"
+      },
+      {
+       "n": 30,
+       "t": "Bottle-nose dolphins"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "",
+   "audio": "audio/part4.mp3",
+   "groups": [
+    {
+     "type": "html",
+     "from": 31,
+     "to": 34,
+     "head": "Questions 31–34",
+     "instr": [
+      "Complete the note below",
+      "Write <strong>NO MORE THAN ONE WORD AND/OR A NUMBER</strong> in each gap"
+     ],
+     "html": "<p class=\"n-title\"><strong>Shark in Australia</strong></p><div class=\"tablewrap\"><table class=\"qtable\"><tr><td>Length:</td><td>largest caught</td><td>16 metres</td></tr><tr><td>Weight:</td><td>Heaviest</td><td>[[31]] kg</td></tr><tr><td>Skeleton:</td><td>Cartilage</td><td></td></tr><tr><td>Skin texture:</td><td>Rough barbs</td><td></td></tr><tr><td>Swimming aids:</td><td>fins and [[32]]</td><td></td></tr><tr><td>Food:</td><td>gathered from the ocean<br>[[33]]<br>Sharks locate food by using their sense of [[34]]</td><td></td></tr></table></div>"
+    },
+    {
+     "type": "mcq",
+     "from": 35,
+     "to": 38,
+     "head": "Questions 35–38",
+     "instr": [
+      "Choose the correct letters <strong>A - C</strong>"
+     ],
+     "items": [
+      {
+       "n": 35,
+       "q": "Sharks meshing uses nets laid",
+       "options": {
+        "A": "along the coastline",
+        "B": "At an angle to the beach",
+        "C": "from the beach to the sea"
+       }
+      },
+      {
+       "n": 36,
+       "q": "Other places that have taken up shark meshing include",
+       "options": {
+        "A": "South Africa",
+        "B": "New Zealand",
+        "C": "Tahiti"
+       }
+      },
+      {
+       "n": 37,
+       "q": "The average number of sharks caught in nets each year is",
+       "options": {
+        "A": "15",
+        "B": "150",
+        "C": "1500"
+       }
+      },
+      {
+       "n": 38,
+       "q": "Most sharks are caught in",
+       "options": {
+        "A": "spring",
+        "B": "summer",
+        "C": "winter"
+       }
+      }
+     ]
+    },
+    {
+     "type": "multi",
+     "from": 39,
+     "to": 40,
+     "head": "Questions 39 and 40",
+     "instr": [
+      "Choose <strong>TWO</strong> letters A - G"
+     ],
+     "prompt": "Which TWO factors reduce the benefits of shark nets?",
+     "options": {
+      "A": "net wrongly positioned",
+      "B": "strong waves and currents",
+      "C": "too many fish",
+      "D": "sharks eat holes in nets",
+      "E": "moving sands",
+      "F": "nets too short",
+      "G": "holes in nets scare sharks"
+     }
+    }
+   ]
+  }
+ ]
+}
